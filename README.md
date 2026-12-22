@@ -1,49 +1,38 @@
-# News Website Frontend
+# Scientific News Website — Vanilla JS Frontend
 
-**News Website Frontend** is a responsive and user-friendly web interface that displays the latest news articles across various categories such as **general news**, **health**, **technology**, **sports**, **entertainment**, and more. This project is built using **HTML**, **CSS**, and **JavaScript** to provide a clean and engaging experience for users seeking current events and trending stories.
+[![GitHub stars](https://img.shields.io/github/stars/Sohranikhan/News-Website-Frontend?style=social)](https://github.com/Sohranikhan/News-Website-Frontend/stargazers) [![GitHub forks](https://img.shields.io/github/forks/Sohranikhan/News-Website-Frontend?style=social)](https://github.com/Sohranikhan/News-Website-Frontend/network/members)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 
-## Table of Contents
+**A multi-category science news site powered by a live news API.**
 
-- [Overview](#overview)
-- [Features](#features)
-- [Technologies Used](#technologies-used)
-- [Live Demo](#live-demo)
-- [Getting Started](#getting-started)
-- [Installation](#installation)
-- [Usage](#usage)
-- [Folder Structure](#folder-structure)
-- [Contributing](#contributing)
-- [License](#license)
+## 📖 Overview
 
-## Overview
+A **scientific news website frontend built with vanilla JavaScript, HTML and CSS**. Dedicated category pages — animals, earth, health and more — fetch and render live articles from a news API, giving a fast, dependency-free reading experience.
 
-The **News Website Frontend** project is designed to provide users with an immersive experience when browsing through news articles. Users can explore news from different categories, view detailed articles, and navigate through a sleek interface. The website is designed to be fully responsive, ensuring an optimal experience on both mobile devices and desktops.
+## ✨ Features
 
-## Features
+- Category pages: animals, earth, health, home and more
+- Live article fetching from a news API
+- No-framework vanilla JS — fast and lightweight
+- Clean multi-page static structure
 
-- 📰 **Latest News Display**: Shows the most recent news articles across multiple categories.
-- 🔍 **Search Functionality**: Users can search for articles based on keywords.
-- 📅 **Category-Based News**: Navigate through different categories like **health**, **technology**, **sports**, and **entertainment**.
-- 🌐 **Responsive Design**: Optimized for both mobile and desktop devices.
-- 🎨 **Modern UI/UX**: A clean and appealing design for a pleasant user experience.
+## 🚀 Getting Started
 
-## Technologies Used
+Serve the folder with any static server, e.g.:
 
-- **HTML5**: For structuring the content of the website.
-- **CSS3**: For styling the layout, using modern features like Flexbox and Grid.
-- **JavaScript**: For interactive features like fetching news data, search functionality, and dynamic content updates.
+```bash
+npx serve .
+# then open the printed URL in your browser
+```
 
-## Getting Started
+## 🛠️ Tech Stack
 
-To run this project on your local machine, follow the instructions below.
+Built with **JavaScript, HTML5, CSS3**.
 
-### Prerequisites
+## 🔍 Keywords
 
-- A modern web browser like Chrome, Firefox, or Edge.
+scientific news website frontend, vanilla JavaScript news app, news API frontend example.
 
-### Installation
+---
 
-1. **Clone the repository**:
-
-   ```bash
-   git clone https://github.com/your-username/news-website-frontend.git
+Built by [Amir Sohail](https://github.com/Sohranikhan) · ⭐ Star this repo if you find it useful! · Explore more projects on [my portfolio](https://github.com/Sohranikhan/Amir-Sohail-Full-Stack-Developer-Portfolio).
